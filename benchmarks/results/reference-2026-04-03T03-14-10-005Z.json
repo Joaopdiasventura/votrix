@@ -1,0 +1,737 @@
+{
+  "configuration": {
+    "basePort": 3100,
+    "connections": 100,
+    "duration": 5,
+    "frameworks": [
+      "votrix",
+      "fastify",
+      "express"
+    ],
+    "host": "127.0.0.1",
+    "metricsIntervalMs": 250,
+    "outputDir": "C:\\Users\\joaop\\projects\\ts\\pure-node\\benchmarks\\results",
+    "pipelining": 1,
+    "repetitions": 2,
+    "scenarios": [
+      "health",
+      "user-detail",
+      "create-user",
+      "bulk-create-users"
+    ],
+    "warmupDuration": 2
+  },
+  "environment": {
+    "cpuModel": "AMD Ryzen 5 5625U with Radeon Graphics         ",
+    "cpuThreads": 12,
+    "nodeVersion": "v24.13.1",
+    "platform": "win32",
+    "totalMemoryBytes": 16540803072
+  },
+  "frameworks": [
+    {
+      "name": "votrix",
+      "scenarios": [
+        {
+          "scenario": "health",
+          "summary": {
+            "cpuAveragePercent": 101.62136375713428,
+            "cpuPeakPercent": 118.8,
+            "durationMs": 5012.5,
+            "latencyAverageMs": 3.0599999999999996,
+            "latencyP95Ms": 3.6666666666666665,
+            "latencyP99Ms": 4.5,
+            "memoryPeakRssBytes": 112291840,
+            "requestsPerSecond": 29969.6,
+            "runs": [
+              {
+                "cpuAveragePercent": 103.48955781314037,
+                "cpuPeakPercent": 118.8,
+                "durationMs": 5013,
+                "latencyAverageMs": 3.05,
+                "latencyP95Ms": 3.6666666666666665,
+                "latencyP99Ms": 4,
+                "memoryPeakRssBytes": 100335616,
+                "requestsPerSecond": 29963.2,
+                "throughputBytesPerSecond": 5542297.6,
+                "warmupRequestsPerSecond": 23440
+              },
+              {
+                "cpuAveragePercent": 99.7531697011282,
+                "cpuPeakPercent": 105.57768924302789,
+                "durationMs": 5012,
+                "latencyAverageMs": 3.07,
+                "latencyP95Ms": 3.6666666666666665,
+                "latencyP99Ms": 5,
+                "memoryPeakRssBytes": 112291840,
+                "requestsPerSecond": 29976,
+                "throughputBytesPerSecond": 5545574.4,
+                "warmupRequestsPerSecond": 29544
+              }
+            ],
+            "throughputBytesPerSecond": 5543936,
+            "warmupRequestsPerSecond": 26492
+          }
+        },
+        {
+          "scenario": "user-detail",
+          "summary": {
+            "cpuAveragePercent": 101.28796070384668,
+            "cpuPeakPercent": 124.20634920634922,
+            "durationMs": 5013,
+            "latencyAverageMs": 3.085,
+            "latencyP95Ms": 3.6666666666666665,
+            "latencyP99Ms": 4,
+            "memoryPeakRssBytes": 118542336,
+            "requestsPerSecond": 27697.6,
+            "runs": [
+              {
+                "cpuAveragePercent": 101.74041759415104,
+                "cpuPeakPercent": 124.20634920634922,
+                "durationMs": 5017,
+                "latencyAverageMs": 3.12,
+                "latencyP95Ms": 3.6666666666666665,
+                "latencyP99Ms": 4,
+                "memoryPeakRssBytes": 102703104,
+                "requestsPerSecond": 27262.4,
+                "throughputBytesPerSecond": 5752832,
+                "warmupRequestsPerSecond": 23792
+              },
+              {
+                "cpuAveragePercent": 100.83550381354232,
+                "cpuPeakPercent": 117.85714285714286,
+                "durationMs": 5009,
+                "latencyAverageMs": 3.05,
+                "latencyP95Ms": 3.6666666666666665,
+                "latencyP99Ms": 4,
+                "memoryPeakRssBytes": 118542336,
+                "requestsPerSecond": 28132.8,
+                "throughputBytesPerSecond": 5934694.4,
+                "warmupRequestsPerSecond": 27592
+              }
+            ],
+            "throughputBytesPerSecond": 5843763.2,
+            "warmupRequestsPerSecond": 25692
+          }
+        },
+        {
+          "scenario": "create-user",
+          "summary": {
+            "cpuAveragePercent": 100.63907501438678,
+            "cpuPeakPercent": 123.80952380952381,
+            "durationMs": 5009.5,
+            "latencyAverageMs": 4.15,
+            "latencyP95Ms": 4.833333333333334,
+            "latencyP99Ms": 6,
+            "memoryPeakRssBytes": 113119232,
+            "requestsPerSecond": 20857.605,
+            "runs": [
+              {
+                "cpuAveragePercent": 101.42228760783064,
+                "cpuPeakPercent": 123.80952380952381,
+                "durationMs": 5010,
+                "latencyAverageMs": 4.19,
+                "latencyP95Ms": 5,
+                "latencyP99Ms": 6,
+                "memoryPeakRssBytes": 95268864,
+                "requestsPerSecond": 20718.41,
+                "throughputBytesPerSecond": 5595545.6,
+                "warmupRequestsPerSecond": 18122
+              },
+              {
+                "cpuAveragePercent": 99.8558624209429,
+                "cpuPeakPercent": 105.97609561752988,
+                "durationMs": 5009,
+                "latencyAverageMs": 4.11,
+                "latencyP95Ms": 4.666666666666667,
+                "latencyP99Ms": 6,
+                "memoryPeakRssBytes": 113119232,
+                "requestsPerSecond": 20996.8,
+                "throughputBytesPerSecond": 5669273.6,
+                "warmupRequestsPerSecond": 21144
+              }
+            ],
+            "throughputBytesPerSecond": 5632409.6,
+            "warmupRequestsPerSecond": 19633
+          }
+        },
+        {
+          "scenario": "bulk-create-users",
+          "summary": {
+            "cpuAveragePercent": 99.82724528682823,
+            "cpuPeakPercent": 117.92828685258965,
+            "durationMs": 5011,
+            "latencyAverageMs": 6.385,
+            "latencyP95Ms": 9,
+            "latencyP99Ms": 14,
+            "memoryPeakRssBytes": 119537664,
+            "requestsPerSecond": 14824,
+            "runs": [
+              {
+                "cpuAveragePercent": 98.64475753143118,
+                "cpuPeakPercent": 117.92828685258965,
+                "durationMs": 5012,
+                "latencyAverageMs": 6.68,
+                "latencyP95Ms": 10.666666666666666,
+                "latencyP99Ms": 17,
+                "memoryPeakRssBytes": 101482496,
+                "requestsPerSecond": 14088.8,
+                "throughputBytesPerSecond": 4535705.6,
+                "warmupRequestsPerSecond": 13664
+              },
+              {
+                "cpuAveragePercent": 101.00973304222529,
+                "cpuPeakPercent": 110.62992125984252,
+                "durationMs": 5010,
+                "latencyAverageMs": 6.09,
+                "latencyP95Ms": 7.333333333333333,
+                "latencyP99Ms": 11,
+                "memoryPeakRssBytes": 119537664,
+                "requestsPerSecond": 15559.2,
+                "throughputBytesPerSecond": 5009817.6,
+                "warmupRequestsPerSecond": 15500
+              }
+            ],
+            "throughputBytesPerSecond": 4772761.6,
+            "warmupRequestsPerSecond": 14582
+          }
+        }
+      ]
+    },
+    {
+      "name": "fastify",
+      "scenarios": [
+        {
+          "scenario": "health",
+          "summary": {
+            "cpuAveragePercent": 99.53149558656885,
+            "cpuPeakPercent": 106,
+            "durationMs": 5008.5,
+            "latencyAverageMs": 3.075,
+            "latencyP95Ms": 4.333333333333334,
+            "latencyP99Ms": 5,
+            "memoryPeakRssBytes": 109064192,
+            "requestsPerSecond": 27494.4,
+            "runs": [
+              {
+                "cpuAveragePercent": 100.09081438322136,
+                "cpuPeakPercent": 106,
+                "durationMs": 5009,
+                "latencyAverageMs": 3.11,
+                "latencyP95Ms": 4.666666666666667,
+                "latencyP99Ms": 5,
+                "memoryPeakRssBytes": 95744000,
+                "requestsPerSecond": 27227.2,
+                "throughputBytesPerSecond": 5065523.2,
+                "warmupRequestsPerSecond": 23720
+              },
+              {
+                "cpuAveragePercent": 98.97217678991635,
+                "cpuPeakPercent": 105.97609561752988,
+                "durationMs": 5008,
+                "latencyAverageMs": 3.04,
+                "latencyP95Ms": 4,
+                "latencyP99Ms": 5,
+                "memoryPeakRssBytes": 109064192,
+                "requestsPerSecond": 27761.6,
+                "throughputBytesPerSecond": 5163827.2,
+                "warmupRequestsPerSecond": 27408
+              }
+            ],
+            "throughputBytesPerSecond": 5114675.2,
+            "warmupRequestsPerSecond": 25564
+          }
+        },
+        {
+          "scenario": "user-detail",
+          "summary": {
+            "cpuAveragePercent": 100.50982722824699,
+            "cpuPeakPercent": 128.515625,
+            "durationMs": 5008.5,
+            "latencyAverageMs": 3.19,
+            "latencyP95Ms": 4.833333333333334,
+            "latencyP99Ms": 5.5,
+            "memoryPeakRssBytes": 109731840,
+            "requestsPerSecond": 26832,
+            "runs": [
+              {
+                "cpuAveragePercent": 101.4186106552632,
+                "cpuPeakPercent": 128.515625,
+                "durationMs": 5009,
+                "latencyAverageMs": 3.21,
+                "latencyP95Ms": 5,
+                "latencyP99Ms": 6,
+                "memoryPeakRssBytes": 96206848,
+                "requestsPerSecond": 26760,
+                "throughputBytesPerSecond": 5672550.4,
+                "warmupRequestsPerSecond": 23592
+              },
+              {
+                "cpuAveragePercent": 99.6010438012308,
+                "cpuPeakPercent": 105.13833992094861,
+                "durationMs": 5008,
+                "latencyAverageMs": 3.17,
+                "latencyP95Ms": 4.666666666666667,
+                "latencyP99Ms": 5,
+                "memoryPeakRssBytes": 109731840,
+                "requestsPerSecond": 26904,
+                "throughputBytesPerSecond": 5702041.6,
+                "warmupRequestsPerSecond": 26904
+              }
+            ],
+            "throughputBytesPerSecond": 5687296,
+            "warmupRequestsPerSecond": 25248
+          }
+        },
+        {
+          "scenario": "create-user",
+          "summary": {
+            "cpuAveragePercent": 122.71266503000294,
+            "cpuPeakPercent": 137.6,
+            "durationMs": 5010,
+            "latencyAverageMs": 6.56,
+            "latencyP95Ms": 14.5,
+            "latencyP99Ms": 20.5,
+            "memoryPeakRssBytes": 266104832,
+            "requestsPerSecond": 14284.8,
+            "runs": [
+              {
+                "cpuAveragePercent": 122.45999824162125,
+                "cpuPeakPercent": 137.20000000000002,
+                "durationMs": 5010,
+                "latencyAverageMs": 6.6,
+                "latencyP95Ms": 15,
+                "latencyP99Ms": 21,
+                "memoryPeakRssBytes": 261742592,
+                "requestsPerSecond": 14165.6,
+                "throughputBytesPerSecond": 3838566.4,
+                "warmupRequestsPerSecond": 12416
+              },
+              {
+                "cpuAveragePercent": 122.96533181838463,
+                "cpuPeakPercent": 137.6,
+                "durationMs": 5010,
+                "latencyAverageMs": 6.52,
+                "latencyP95Ms": 14,
+                "latencyP99Ms": 20,
+                "memoryPeakRssBytes": 266104832,
+                "requestsPerSecond": 14404,
+                "throughputBytesPerSecond": 3902873.6,
+                "warmupRequestsPerSecond": 14260
+              }
+            ],
+            "throughputBytesPerSecond": 3870720,
+            "warmupRequestsPerSecond": 13338
+          }
+        },
+        {
+          "scenario": "bulk-create-users",
+          "summary": {
+            "cpuAveragePercent": 122.08076422149145,
+            "cpuPeakPercent": 146.99248120300751,
+            "durationMs": 5011.5,
+            "latencyAverageMs": 9.06,
+            "latencyP95Ms": 18.333333333333332,
+            "latencyP99Ms": 24,
+            "memoryPeakRssBytes": 281706496,
+            "requestsPerSecond": 10627.205,
+            "runs": [
+              {
+                "cpuAveragePercent": 123.23477212513731,
+                "cpuPeakPercent": 141.73228346456693,
+                "durationMs": 5010,
+                "latencyAverageMs": 8.89,
+                "latencyP95Ms": 17.666666666666664,
+                "latencyP99Ms": 24,
+                "memoryPeakRssBytes": 274817024,
+                "requestsPerSecond": 10831.2,
+                "throughputBytesPerSecond": 3498188.8,
+                "warmupRequestsPerSecond": 9416
+              },
+              {
+                "cpuAveragePercent": 120.92675631784557,
+                "cpuPeakPercent": 146.99248120300751,
+                "durationMs": 5013,
+                "latencyAverageMs": 9.23,
+                "latencyP95Ms": 19,
+                "latencyP99Ms": 24,
+                "memoryPeakRssBytes": 281706496,
+                "requestsPerSecond": 10423.21,
+                "throughputBytesPerSecond": 3367116.8,
+                "warmupRequestsPerSecond": 10428
+              }
+            ],
+            "throughputBytesPerSecond": 3432652.8,
+            "warmupRequestsPerSecond": 9922
+          }
+        }
+      ]
+    },
+    {
+      "name": "express",
+      "scenarios": [
+        {
+          "scenario": "health",
+          "summary": {
+            "cpuAveragePercent": 101.0275856634749,
+            "cpuPeakPercent": 117.85714285714286,
+            "durationMs": 5003,
+            "latencyAverageMs": 5.255,
+            "latencyP95Ms": 6,
+            "latencyP99Ms": 7,
+            "memoryPeakRssBytes": 119652352,
+            "requestsPerSecond": 17052.41,
+            "runs": [
+              {
+                "cpuAveragePercent": 102.09833475474287,
+                "cpuPeakPercent": 117.85714285714286,
+                "durationMs": 5011,
+                "latencyAverageMs": 5.34,
+                "latencyP95Ms": 6,
+                "latencyP99Ms": 8,
+                "memoryPeakRssBytes": 102944768,
+                "requestsPerSecond": 16826.41,
+                "throughputBytesPerSecond": 3802521.6,
+                "warmupRequestsPerSecond": 14614
+              },
+              {
+                "cpuAveragePercent": 99.95683657220692,
+                "cpuPeakPercent": 104.74308300395256,
+                "durationMs": 4995,
+                "latencyAverageMs": 5.17,
+                "latencyP95Ms": 6,
+                "latencyP99Ms": 6,
+                "memoryPeakRssBytes": 119652352,
+                "requestsPerSecond": 17278.41,
+                "throughputBytesPerSecond": 3904921.6,
+                "warmupRequestsPerSecond": 17336
+              }
+            ],
+            "throughputBytesPerSecond": 3853721.6,
+            "warmupRequestsPerSecond": 15975
+          }
+        },
+        {
+          "scenario": "user-detail",
+          "summary": {
+            "cpuAveragePercent": 100.0538756824352,
+            "cpuPeakPercent": 117.85714285714286,
+            "durationMs": 5008.5,
+            "latencyAverageMs": 5.92,
+            "latencyP95Ms": 6.333333333333334,
+            "latencyP99Ms": 7.5,
+            "memoryPeakRssBytes": 126345216,
+            "requestsPerSecond": 15856,
+            "runs": [
+              {
+                "cpuAveragePercent": 100.3962000622119,
+                "cpuPeakPercent": 117.85714285714286,
+                "durationMs": 5010,
+                "latencyAverageMs": 5.95,
+                "latencyP95Ms": 6.666666666666667,
+                "latencyP99Ms": 8,
+                "memoryPeakRssBytes": 103624704,
+                "requestsPerSecond": 15730.4,
+                "throughputBytesPerSecond": 3979878.4,
+                "warmupRequestsPerSecond": 13448
+              },
+              {
+                "cpuAveragePercent": 99.71155130265849,
+                "cpuPeakPercent": 105.97609561752988,
+                "durationMs": 5007,
+                "latencyAverageMs": 5.89,
+                "latencyP95Ms": 6,
+                "latencyP99Ms": 7,
+                "memoryPeakRssBytes": 126345216,
+                "requestsPerSecond": 15981.6,
+                "throughputBytesPerSecond": 4043366.4,
+                "warmupRequestsPerSecond": 15696
+              }
+            ],
+            "throughputBytesPerSecond": 4011622.4,
+            "warmupRequestsPerSecond": 14572
+          }
+        },
+        {
+          "scenario": "create-user",
+          "summary": {
+            "cpuAveragePercent": 100.98306577726501,
+            "cpuPeakPercent": 124.4,
+            "durationMs": 5007.5,
+            "latencyAverageMs": 7.5649999999999995,
+            "latencyP95Ms": 8.333333333333332,
+            "latencyP99Ms": 9,
+            "memoryPeakRssBytes": 115818496,
+            "requestsPerSecond": 12298.4,
+            "runs": [
+              {
+                "cpuAveragePercent": 102.7146615344414,
+                "cpuPeakPercent": 124.4,
+                "durationMs": 5007,
+                "latencyAverageMs": 7.76,
+                "latencyP95Ms": 8.666666666666666,
+                "latencyP99Ms": 10,
+                "memoryPeakRssBytes": 99221504,
+                "requestsPerSecond": 12128.8,
+                "throughputBytesPerSecond": 3784499.2,
+                "warmupRequestsPerSecond": 10436
+              },
+              {
+                "cpuAveragePercent": 99.25147002008863,
+                "cpuPeakPercent": 105.13833992094861,
+                "durationMs": 5008,
+                "latencyAverageMs": 7.37,
+                "latencyP95Ms": 8,
+                "latencyP99Ms": 8,
+                "memoryPeakRssBytes": 115818496,
+                "requestsPerSecond": 12468,
+                "throughputBytesPerSecond": 3889766.4,
+                "warmupRequestsPerSecond": 12336
+              }
+            ],
+            "throughputBytesPerSecond": 3837132.8,
+            "warmupRequestsPerSecond": 11386
+          }
+        },
+        {
+          "scenario": "bulk-create-users",
+          "summary": {
+            "cpuAveragePercent": 101.71266957555167,
+            "cpuPeakPercent": 117.85714285714286,
+            "durationMs": 5008.5,
+            "latencyAverageMs": 10.010000000000002,
+            "latencyP95Ms": 10.5,
+            "latencyP99Ms": 11.5,
+            "memoryPeakRssBytes": 118276096,
+            "requestsPerSecond": 9556.8,
+            "runs": [
+              {
+                "cpuAveragePercent": 103.3076087792922,
+                "cpuPeakPercent": 117.85714285714286,
+                "durationMs": 5009,
+                "latencyAverageMs": 10.13,
+                "latencyP95Ms": 11,
+                "latencyP99Ms": 12,
+                "memoryPeakRssBytes": 98713600,
+                "requestsPerSecond": 9424.8,
+                "throughputBytesPerSecond": 3430604.8,
+                "warmupRequestsPerSecond": 8169
+              },
+              {
+                "cpuAveragePercent": 100.11773037181116,
+                "cpuPeakPercent": 104.74308300395256,
+                "durationMs": 5008,
+                "latencyAverageMs": 9.89,
+                "latencyP95Ms": 10,
+                "latencyP99Ms": 11,
+                "memoryPeakRssBytes": 118276096,
+                "requestsPerSecond": 9688.8,
+                "throughputBytesPerSecond": 3526860.8,
+                "warmupRequestsPerSecond": 9584
+              }
+            ],
+            "throughputBytesPerSecond": 3478732.8,
+            "warmupRequestsPerSecond": 8876.5
+          }
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-04-03T03:14:10.005Z",
+  "comparisons": [
+    {
+      "frameworkDeltas": [
+        {
+          "deltaToLeaderPercent": 0,
+          "framework": "votrix",
+          "requestsPerSecond": 29969.6,
+          "spreadPercent": 0.04270994607869065
+        },
+        {
+          "deltaToLeaderPercent": -8.259035822967265,
+          "framework": "fastify",
+          "requestsPerSecond": 27494.4,
+          "spreadPercent": 1.9436685288640516
+        },
+        {
+          "deltaToLeaderPercent": -43.10097565533073,
+          "framework": "express",
+          "requestsPerSecond": 17052.41,
+          "spreadPercent": 2.650651726061008
+        }
+      ],
+      "leader": {
+        "framework": "votrix",
+        "requestsPerSecond": 29969.6
+      },
+      "scenario": "health",
+      "votrix": {
+        "deltaToLeaderPercent": 0,
+        "requestsPerSecond": 29969.6
+      }
+    },
+    {
+      "frameworkDeltas": [
+        {
+          "deltaToLeaderPercent": 0,
+          "framework": "votrix",
+          "requestsPerSecond": 27697.6,
+          "spreadPercent": 3.1425105424296613
+        },
+        {
+          "deltaToLeaderPercent": -3.125180521055971,
+          "framework": "fastify",
+          "requestsPerSecond": 26832,
+          "spreadPercent": 0.5366726296958855
+        },
+        {
+          "deltaToLeaderPercent": -42.7531627289007,
+          "framework": "express",
+          "requestsPerSecond": 15856,
+          "spreadPercent": 1.5842583249243234
+        }
+      ],
+      "leader": {
+        "framework": "votrix",
+        "requestsPerSecond": 27697.6
+      },
+      "scenario": "user-detail",
+      "votrix": {
+        "deltaToLeaderPercent": 0,
+        "requestsPerSecond": 27697.6
+      }
+    },
+    {
+      "frameworkDeltas": [
+        {
+          "deltaToLeaderPercent": 0,
+          "framework": "votrix",
+          "requestsPerSecond": 20857.605,
+          "spreadPercent": 1.334717001304797
+        },
+        {
+          "deltaToLeaderPercent": -31.51275038529112,
+          "framework": "fastify",
+          "requestsPerSecond": 14284.8,
+          "spreadPercent": 1.66890681003584
+        },
+        {
+          "deltaToLeaderPercent": -41.03637498169133,
+          "framework": "express",
+          "requestsPerSecond": 12298.4,
+          "spreadPercent": 2.7580823521758986
+        }
+      ],
+      "leader": {
+        "framework": "votrix",
+        "requestsPerSecond": 20857.605
+      },
+      "scenario": "create-user",
+      "votrix": {
+        "deltaToLeaderPercent": 0,
+        "requestsPerSecond": 20857.605
+      }
+    },
+    {
+      "frameworkDeltas": [
+        {
+          "deltaToLeaderPercent": 0,
+          "framework": "votrix",
+          "requestsPerSecond": 14824,
+          "spreadPercent": 9.919050188882903
+        },
+        {
+          "deltaToLeaderPercent": -28.310813545601725,
+          "framework": "fastify",
+          "requestsPerSecond": 10627.205,
+          "spreadPercent": 3.839109154288466
+        },
+        {
+          "deltaToLeaderPercent": -35.531570426335676,
+          "framework": "express",
+          "requestsPerSecond": 9556.8,
+          "spreadPercent": 2.7624309392265194
+        }
+      ],
+      "leader": {
+        "framework": "votrix",
+        "requestsPerSecond": 14824
+      },
+      "scenario": "bulk-create-users",
+      "votrix": {
+        "deltaToLeaderPercent": 0,
+        "requestsPerSecond": 14824
+      }
+    }
+  ],
+  "rankings": [
+    {
+      "order": [
+        {
+          "framework": "votrix",
+          "requestsPerSecond": 29969.6
+        },
+        {
+          "framework": "fastify",
+          "requestsPerSecond": 27494.4
+        },
+        {
+          "framework": "express",
+          "requestsPerSecond": 17052.41
+        }
+      ],
+      "scenario": "health"
+    },
+    {
+      "order": [
+        {
+          "framework": "votrix",
+          "requestsPerSecond": 27697.6
+        },
+        {
+          "framework": "fastify",
+          "requestsPerSecond": 26832
+        },
+        {
+          "framework": "express",
+          "requestsPerSecond": 15856
+        }
+      ],
+      "scenario": "user-detail"
+    },
+    {
+      "order": [
+        {
+          "framework": "votrix",
+          "requestsPerSecond": 20857.605
+        },
+        {
+          "framework": "fastify",
+          "requestsPerSecond": 14284.8
+        },
+        {
+          "framework": "express",
+          "requestsPerSecond": 12298.4
+        }
+      ],
+      "scenario": "create-user"
+    },
+    {
+      "order": [
+        {
+          "framework": "votrix",
+          "requestsPerSecond": 14824
+        },
+        {
+          "framework": "fastify",
+          "requestsPerSecond": 10627.205
+        },
+        {
+          "framework": "express",
+          "requestsPerSecond": 9556.8
+        }
+      ],
+      "scenario": "bulk-create-users"
+    }
+  ]
+}

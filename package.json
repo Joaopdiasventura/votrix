@@ -1,0 +1,45 @@
+{
+  "name": "votrix",
+  "version": "1.0.0",
+  "description": "A lightweight reusable HTTP framework for Node.js with middleware, routing and async logging.",
+  "license": "ISC",
+  "author": "João Paulo Dias <joaopdias.dev@gmail.com>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "bench": "node --experimental-strip-types benchmarks/run.ts",
+    "bench:analyze": "node --experimental-strip-types benchmarks/analyze-results.ts",
+    "bench:trial": "node --experimental-strip-types benchmarks/run-trial.ts",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\" \"benchmarks/**/*.ts\"",
+    "lint": "eslint \"src/**/*.ts\" \"test/**/*.ts\" \"benchmarks/**/*.ts\" --fix",
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.5.0",
+    "autocannon": "^8.0.0",
+    "eslint": "^10.1.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "express": "^5.2.1",
+    "fastify": "^5.8.4",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1",
+    "typescript-eslint": "^8.57.2"
+  }
+}
