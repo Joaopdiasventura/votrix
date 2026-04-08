@@ -1,5 +1,7 @@
 # Votrix
 
+Portuguese (Brazil) version: [README.pt-BR.md](./README.pt-BR.md).
+
 ## 1. Architecture
 
 `App` wraps `node:http.createServer`, installs optional middleware, and forwards `(req, res)` to `Router.handleRequest()`.
