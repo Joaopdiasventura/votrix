@@ -18,6 +18,14 @@
     "dist"
   ],
   "sideEffects": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joaopdiasventura/Votrix.git"
+  },
+  "homepage": "https://github.com/Joaopdiasventura/Votrix",
+  "bugs": {
+    "url": "https://github.com/Joaopdiasventura/Votrix/issues"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "bench": "node --experimental-strip-types benchmarks/run.ts",
